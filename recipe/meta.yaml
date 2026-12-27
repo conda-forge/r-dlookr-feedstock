@@ -3,7 +3,7 @@
 
 package:
   name: r-dlookr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 122641058c3cc651efc9c03f42cf342696d1616dfcac00b27ba49936910db770
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
